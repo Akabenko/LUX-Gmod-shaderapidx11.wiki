@@ -133,7 +133,8 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 
 ## Used technologies, articles and papers:
 - https://sears2424.github.io/posts/
-- https://www.humus.name/Articles/PracticalClusteredShading.pdf
+- https://www.dmitrex.com/publications/Enhancing%20the%20looks%20of%20Source%20Engine%20in%20Military%20Conflict%20Vietnam.pdf
+- [Practical Clustered Shading](https://www.humus.name/Articles/PracticalClusteredShading.pdf)
 - https://bartwronski.com/2019/09/22/local-linear-models-guided-filter/
 - https://www.alexandre-pestana.com/volumetric-lights/
 - https://bartwronski.com/wp-content/uploads/2014/08/bwronski_volumetric_fog_siggraph2014.pdf
