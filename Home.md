@@ -131,5 +131,21 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 | IMAGE_FORMAT_BC4 | 74 | 7.6 vtfedit++ ficool2 format. Same as ATI2N. |
 
 
+Used technologies, articles and papers:
+- https://sears2424.github.io/posts/obm-part4/
+- https://www.humus.name/Articles/PracticalClusteredShading.pdf
+- https://bartwronski.com/2019/09/22/local-linear-models-guided-filter/
+- https://www.alexandre-pestana.com/volumetric-lights/
+- https://bartwronski.com/wp-content/uploads/2014/08/bwronski_volumetric_fog_siggraph2014.pdf
+- https://d29g4g2dyqv443.cloudfront.net/sites/default/files/akamai/gameworks%2Fdownloads%2Fpapers%2FNVVL%2FFast_Flexible_Physically-Based_Volumetric_Light_Scattering.pdf
+- [XeGTAO](https://github.com/GameTechDev/XeGTAO)
+- [Next Generation Post Processing in Call of Duty: Advanced Warfare](https://www.iryoku.com/next-generation-post-processing-in-call-of-duty-advanced-warfare/)
+- [HBAO+](https://github.com/NVIDIAGameWorks/HBAOPlus)
+- [Screen Space Planar Reflections in Ghost Recon Wildlands Rémi Génin](https://remi-genin.github.io/posts/screen-space-planar-reflections-in-ghost-recon-wildlands/)
+- [Optimized pixel-projected reflections for planar reflectors[(https://advances.realtimerendering.com/s2017/PixelProjectedReflectionsAC_v_1.92_withNotes.pdf)
+- [Screen Space Emissive Material](https://kosmonautblog.wordpress.com/2016/10/02/screen-space-emissive-materials/)
+- [2018 Mayaux - Horizon-Based Indirect Lighting (HBIL)](https://github.com/Patapom/GodComplex/blob/master/Tests/TestHBIL/2018%20Mayaux%20-%20Horizon-Based%20Indirect%20Lighting%20(HBIL).pdf)
+
+
 
 
