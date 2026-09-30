@@ -37,6 +37,8 @@ You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https:
 ```
 -final -both -StaticPropPolys -StaticPropLighting -lightmapformat rgbeastyle3 -propalpha -textureshadows -noskyboxrecurse
 ```
+[CompilePal](https://github.com/ruarai/CompilePal/releases/tag/v029) might come in handy for convenience.
+
 List of the games with Alpha lightmap support:
 - [Counter-Strike:Global Offensive](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive)
 - [Insurgency](https://developer.valvesoftware.com/wiki/Insurgency)
