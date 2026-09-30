@@ -110,7 +110,7 @@ List of the games with Alpha lightmap support:
 |[WorldGGX](https://developer.valvesoftware.com/wiki/WorldGGX)| Ported from [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy) . Can be used without the manual fallback. Gmod already have the fallback to [WorldVertexTransition](https://developer.valvesoftware.com/wiki/WorldVertexTransition) on DX9. |
 |[Charatcter](https://developer.valvesoftware.com/wiki/Character_(shader))||
 |[Lightmapped_4WayBlend](https://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend)|With 4 bumpmap support.|
-
+|Grass | TODO: Document on Valve wiki. |
 
 
 
