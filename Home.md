@@ -1,7 +1,7 @@
 # Globals
 
 ### VMT Fallback
-```cpp
+```c
 VertexLitGeneric
 {
 $basetexture "models/my_phong_tex"
