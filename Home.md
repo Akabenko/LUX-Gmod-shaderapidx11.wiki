@@ -76,7 +76,7 @@ VertexLitGeneric
 | IMAGE_FORMAT_DXT1_RUNTIME | 65 | Invalid. |
 | IMAGE_FORMAT_TITANFALL_BC6H| 66 | 7.5 vtf Titanfall DX11 format. |
 | IMAGE_FORMAT_TITANFALL_BC7 | 67 | 7.5 vtf Titanfall DX11 format. |
-| IMAGE_FORMAT_TITANFALL_INTZ | 68 | Legacy format from D3D9. Non functional on D3D11. |
+| IMAGE_FORMAT_INTZ | 68 | Legacy format from D3D9. Non functional on D3D11. |
 | IMAGE_FORMAT_R8 | 69 | 7.6 vtf Strata Source DX11 format. |
 | IMAGE_FORMAT_BC7 | 70 | 7.6 vtf Strata Source DX11 format. |
 | IMAGE_FORMAT_BC6H | 71 | 7.6 vtf Strata Source DX11 format. |
