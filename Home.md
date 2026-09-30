@@ -145,7 +145,9 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 - [Optimized pixel-projected reflections for planar reflectors Adam Cichocki](https://advances.realtimerendering.com/s2017/PixelProjectedReflectionsAC_v_1.92_withNotes.pdf)
 - [2016 Screen Space Emissive Material](https://kosmonautblog.wordpress.com/2016/10/02/screen-space-emissive-materials/)
 - [2018 Mayaux - Horizon-Based Indirect Lighting (HBIL)](https://github.com/Patapom/GodComplex/blob/master/Tests/TestHBIL/2018%20Mayaux%20-%20Horizon-Based%20Indirect%20Lighting%20(HBIL).pdf)
-
+- https://sites.google.com/site/richgel99/?pli=1&authuser=0
+- https://developer.download.nvidia.com/SDK/10.5/opengl/src/cascaded_shadow_maps/doc/cascaded_shadow_maps.pdf
+- https://cdn2.unrealengine.com/Resources/files/Final_GDC2011EpicGamesDemo-1726411193.pdf
 
 
 
