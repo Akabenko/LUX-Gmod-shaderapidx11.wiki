@@ -132,7 +132,7 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 
 
 ## Used technologies, articles and papers:
-- https://sears2424.github.io/posts/obm-part4/
+- https://sears2424.github.io/posts/
 - https://www.humus.name/Articles/PracticalClusteredShading.pdf
 - https://bartwronski.com/2019/09/22/local-linear-models-guided-filter/
 - https://www.alexandre-pestana.com/volumetric-lights/
@@ -142,7 +142,7 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 - [Next Generation Post Processing in Call of Duty: Advanced Warfare](https://www.iryoku.com/next-generation-post-processing-in-call-of-duty-advanced-warfare/)
 - [HBAO+](https://github.com/NVIDIAGameWorks/HBAOPlus)
 - [Screen Space Planar Reflections in Ghost Recon Wildlands Rémi Génin](https://remi-genin.github.io/posts/screen-space-planar-reflections-in-ghost-recon-wildlands/)
-- [Optimized pixel-projected reflections for planar reflectors[(https://advances.realtimerendering.com/s2017/PixelProjectedReflectionsAC_v_1.92_withNotes.pdf)
+- [Optimized pixel-projected reflections for planar reflectors Adam Cichocki](https://advances.realtimerendering.com/s2017/PixelProjectedReflectionsAC_v_1.92_withNotes.pdf)
 - [Screen Space Emissive Material](https://kosmonautblog.wordpress.com/2016/10/02/screen-space-emissive-materials/)
 - [2018 Mayaux - Horizon-Based Indirect Lighting (HBIL)](https://github.com/Patapom/GodComplex/blob/master/Tests/TestHBIL/2018%20Mayaux%20-%20Horizon-Based%20Indirect%20Lighting%20(HBIL).pdf)
 
