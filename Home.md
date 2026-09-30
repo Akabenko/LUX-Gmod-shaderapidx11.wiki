@@ -85,7 +85,7 @@ VertexLitGeneric
 | IMAGE_FORMAT_BC4 | 74 | 7.6 vtfedit++ ficool2 format. Same as ATI2N. |
 
 ### Shaders
-
+`shaderapidx11` based on [LUX shaders](https://developer.valvesoftware.com/wiki/LUX) and on ported shaders from other games.
 | Shader | Description |
 |---|---|
 | [PBR (Strata shader)](https://developer.valvesoftware.com/wiki/PBR_(Strata_shader)) | More info on [Strata Source wiki](https://wiki.stratasource.org/material/reference/PBR). |
