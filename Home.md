@@ -18,6 +18,10 @@ VertexLitGeneric
 
 ### CSM
 shaderapidx11 support CSM as CS:GO/INS2 style. And require the alpha of lightmaps.
+You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https://ficool2.github.io/HammerPlusPlus-Website/tools.html), using `-lightmapformat rgbeastyle3 -propalpha`. The final command line for VRAD++:
+```
+-final -both -StaticPropPolys -StaticPropLighting -lightmapformat rgbeastyle3 -propalpha -textureshadows -noskyboxrecurse
+```
 List of the games with Alpha lightmap support:
 - [Counter-Strike:Global Offensive](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive)
 - [Insurgency](https://developer.valvesoftware.com/wiki/Insurgency)
