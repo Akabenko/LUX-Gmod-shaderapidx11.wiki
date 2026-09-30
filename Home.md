@@ -1,7 +1,7 @@
 # Globals
 
 Launch:
-- Added `-shaderapi shaderapidx11` to command line of Garry's mod, [HLMV](https://developer.valvesoftware.com/wiki/Half-Life_Model_Viewer) or [HLMV++](https://developer.valvesoftware.com/wiki/Half-Life_Model_Viewer%2B%2B). Also in next update Hammer++ will be get support of `-shaderapi` command. Sad, but adding of `-shaderapi` for Gmod require the Hex patch of the `launcher.dll` [#3253](https://github.com/Facepunch/garrysmod-requests/issues/3253).
+Add `-shaderapi shaderapidx11` to command line of Garry's mod, [HLMV](https://developer.valvesoftware.com/wiki/Half-Life_Model_Viewer) or [HLMV++](https://developer.valvesoftware.com/wiki/Half-Life_Model_Viewer%2B%2B). Also in next update Hammer++ will be get support of `-shaderapi` command. Sad, but adding of `-shaderapi` for Gmod require the Hex patch of the `launcher.dll` [#3253](https://github.com/Facepunch/garrysmod-requests/issues/3253).
 
 ### VMT Fallback
 ```cpp
