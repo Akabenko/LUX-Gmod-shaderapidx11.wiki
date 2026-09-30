@@ -12,3 +12,82 @@ VertexLitGeneric
 	}
 }
 ```
+
+### Image formats
+
+| Image format | Value | Description |
+|---|:---:|---|
+| IMAGE_FORMAT_I8 | 5 | Same as `IMAGE_FORMAT_R8`. |
+| IMAGE_FORMAT_IA88 | 6 | Fallback to `IMAGE_FORMAT_RGBA8888`. |
+| IMAGE_FORMAT_P8 | 7 |  |
+| IMAGE_FORMAT_A8 | 8 | `DXGI_FORMAT_A8_UNORM`. |
+| IMAGE_FORMAT_BGR888_BLUESCREEEN | 9 |  |
+| IMAGE_FORMAT_BGR888_BLUESCREEEN | 10 |  |
+| IMAGE_FORMAT_BC1 | 13 | Same as `IMAGE_FORMAT_DXT1` on D3D9. |
+| IMAGE_FORMAT_BC2 | 14 | Same as `IMAGE_FORMAT_DXT3` on D3D9. |
+| IMAGE_FORMAT_BC3 | 15 | Same as `IMAGE_FORMAT_DXT5` on D3D9. |
+| IMAGE_FORMAT_BGRX8888 | 16 |  |
+| IMAGE_FORMAT_BGR565 | 17 |  |
+| IMAGE_FORMAT_BGRX5551 | 18 |  |
+| IMAGE_FORMAT_BGRA4444 | 19 |  |
+| IMAGE_FORMAT_DXT1_ONEBITALPHA | 20 |  |
+| IMAGE_FORMAT_BGRA5551 | 21 |  |
+| IMAGE_FORMAT_UV88 | 22 |  |
+| IMAGE_FORMAT_UVWQ8888 | 23 |  |
+| IMAGE_FORMAT_UVLX8888 | 26 |  |
+| IMAGE_FORMAT_R32F | 27 |  |
+| IMAGE_FORMAT_RGB323232F | 28 | `DXGI_FORMAT_R32G32B32A32_FLOAT` |
+| IMAGE_FORMAT_RGBA32323232F | 29 |  |
+| IMAGE_FORMAT_RG1616F | 30 | Useful for vertex textures. `IMAGE_FORMAT_RG1616F` and `IMAGE_FORMAT_RG3232F` would be a great format for Variance Shadow Maps (VSM shadow filtering), as well as for Dual paraboloid point lights. Not avable for `POSIX`. <br>VSM layers:<br>`.R` - Depth<br>`.G` - Depth^2 |
+| IMAGE_FORMAT_RG3232F | 31 |  |
+| IMAGE_FORMAT_RGBX8888 | 32 | |
+| IMAGE_FORMAT_NV_NULL | 33 | Same as `IMAGE_FORMAT_R1`. |
+| IMAGE_FORMAT_ATI1N | 34 | BC4. Two-surface ATI1N **.vtf** format. |
+| IMAGE_FORMAT_ATI2N | 35 | BC5. One-surface ATI2N / DXN format. **.vtf** texture format for bump texture. Third layer should be calculated from `.xy`, but `.z` layer is always white. So you can use it in custom shaders and calculate `.z` manual, using `HLSL`. This format used 3Dc block-based compression technique: [ATI Radeon X800 3Dc™ White Paper](https://web.archive.org/web/20051030091037/http://www.ati.com/products/radeonx800/3DcWhitePaper.pdf). |
+| IMAGE_FORMAT_RGBA1010102 | 36 | 10 bit-per component render targets. |
+| IMAGE_FORMAT_BGRA1010102 | 37 | |
+| IMAGE_FORMAT_R16F | 38 | |
+| IMAGE_FORMAT_D16 | 39 | |
+| IMAGE_FORMAT_D15S1 | 40 | |
+| IMAGE_FORMAT_D32F | 41 | Replaced invalid `IMAGE_FORMAT_D32`. |
+| IMAGE_FORMAT_D24S8 | 42 | |
+| IMAGE_FORMAT_R24G8 | 43 | Removed `IMAGE_FORMAT_LINEAR_D24S8 `. |
+| IMAGE_FORMAT_D24X8 | 44 |  |
+| IMAGE_FORMAT_D32FS8X24 | 45 | Removed `IMAGE_FORMAT_D24X4S4`. |
+| IMAGE_FORMAT_D24FS8 | 46 |   |
+| IMAGE_FORMAT_D16_SHADOW | 47 |  |
+| IMAGE_FORMAT_D24X8_SHADOW | 48 |  |
+| IMAGE_FORMAT_RGB111110F | 49 | HDR 32 bit format. Removed `IMAGE_FORMAT_LINEAR_BGRX888`.  |
+| IMAGE_FORMAT_R1 | 50 | With fallback to `IMAGE_FORMAT_R8`. Removed `IMAGE_FORMAT_LINEAR_RGBA8888`. |
+| IMAGE_FORMAT_RG88 | 51 | Removed `IMAGE_FORMAT_LINEAR_ABGR8888`.  |
+| IMAGE_FORMAT_R9G9B9E5_SHAREDEXP | 52 | Removed `IMAGE_FORMAT_LINEAR_ARGB8888`.  |
+| IMAGE_FORMAT_R16 | 53 | Removed `IMAGE_FORMAT_LINEAR_BGRA8888`. |
+| IMAGE_FORMAT_R32 | 54 | Used for compute shader tonemapping from Titanfall. Removed `IMAGE_FORMAT_LINEAR_RGB888`.  |
+| IMAGE_FORMAT_LINEAR_BGR888 | 55 | |
+| IMAGE_FORMAT_LINEAR_BGRX5551 | 56 |  |
+| IMAGE_FORMAT_LINEAR_I8 | 57 |  |
+| IMAGE_FORMAT_LINEAR_RGBA16161616 | 58 |  |
+| IMAGE_FORMAT_LINEAR_A8 | 59 |  |
+| IMAGE_FORMAT_LINEAR_DXT1 | 60 |  |
+| IMAGE_FORMAT_LINEAR_DXT3 | 61 |  |
+| IMAGE_FORMAT_LINEAR_DXT5 | 62 |  |
+| IMAGE_FORMAT_LE_BGRX8888 | 63 |  |
+| IMAGE_FORMAT_LE_BGRA8888 | 64 |  |
+| IMAGE_FORMAT_DXT1_RUNTIME | 65 |  |
+| IMAGE_FORMAT_TITANFALL_BC6H| 66 | 7.5 vtf Titanfall DX11 format. |
+| IMAGE_FORMAT_TITANFALL_BC7 | 67 | 7.5 vtf Titanfall DX11 format. |
+| IMAGE_FORMAT_TITANFALL_INTZ | 68 | Legacy format from D3D9. Non functional on D3D11. |
+| IMAGE_FORMAT_R8 | 69 | 7.6 vtf Strata Source DX11 format. |
+| IMAGE_FORMAT_BC7 | 70 | 7.6 vtf Strata Source DX11 format. |
+| IMAGE_FORMAT_BC6H | 71 | 7.6 vtf Strata Source DX11 format. |
+| IMAGE_FORMAT_BC6H_UNSIGNED | 72 | 7.6 vtfedit++ ficool2 format. |
+| IMAGE_FORMAT_BC5 | 73 | 7.6 vtfedit++ ficool2 format. Same as ATI1N. |
+| IMAGE_FORMAT_BC4 | 74 | 7.6 vtfedit++ ficool2 format. Same as ATI2N. |
+
+
+
+
+
+
+
+
