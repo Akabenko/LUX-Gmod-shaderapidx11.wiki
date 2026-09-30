@@ -32,7 +32,7 @@ VertexLitGeneric
 
 
 ### CSM
-shaderapidx11 support [Env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) as CS:GO/INS2 style. And require the alpha of lightmaps.
+shaderapidx11 support [Env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) as CS:GO/INS2 style `cl_csm_enabled 1`. And require the alpha of lightmaps.
 You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https://ficool2.github.io/HammerPlusPlus-Website/tools.html), using `-lightmapformat rgbeastyle3 -propalpha`. The final command line for VRAD++:
 ```
 -final -both -StaticPropPolys -StaticPropLighting -lightmapformat rgbeastyle3 -propalpha -textureshadows -noskyboxrecurse
@@ -44,6 +44,8 @@ List of the games with Alpha lightmap support:
 - [Black Mesa](https://developer.valvesoftware.com/wiki/Black_Mesa_(Source))
 - [Military Conflict: Vietnam](https://developer.valvesoftware.com/wiki/Military_Conflict:_Vietnam)
 - [Tactical Intervention](https://developer.valvesoftware.com/wiki/Tactical_Intervention) (Download [Tactical Intervention Revived](https://github.com/vingard/Tactical-Intervention-Revived?tab=readme-ov-file#how-to-install))
+
+You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the CSM [blending with .RGB of lightmaps from G-String by Biohazard90](https://github.com/Biohazard90/g-string_2013/blob/master/sp/src/materialsystem/stdshaders/lightmappedgeneric_ps2_3_x.h#L524). It’s not perfect and doesn’t work for all maps. It looks bad indoors.
 
 ### Image formats
 
