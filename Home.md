@@ -84,8 +84,12 @@ VertexLitGeneric
 | IMAGE_FORMAT_BC5 | 73 | 7.6 vtfedit++ ficool2 format. Same as ATI1N. |
 | IMAGE_FORMAT_BC4 | 74 | 7.6 vtfedit++ ficool2 format. Same as ATI2N. |
 
-
-
+### Shaders
+- [PBR (Strata shader)](https://developer.valvesoftware.com/wiki/PBR_(Strata_shader)) [Strata Source wiki](https://wiki.stratasource.org/material/reference/PBR)
+- [SurfaceGGX](https://developer.valvesoftware.com/wiki/SurfaceGGX) — ported from [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy) . Can be used without the manual fallback. Gmod already have the fallback to [VertexLitGeneric](https://developer.valvesoftware.com/wiki/VertexLitGeneric) on DX9.
+- [WorldGGX](https://developer.valvesoftware.com/wiki/WorldGGX) — ported from [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy) . Can be used without the manual fallback. Gmod already have the fallback to [WorldVertexTransition](https://developer.valvesoftware.com/wiki/WorldVertexTransition) on DX9.
+- [Charatcter](https://developer.valvesoftware.com/wiki/Character_(shader)).
+- [Lightmapped_4WayBlend](https://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend) with 4 bumpmap support.
 
 
 
