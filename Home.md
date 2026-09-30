@@ -5,6 +5,7 @@ Add `-shaderapi shaderapidx11` to command line of Garry's mod, [HLMV](https://de
 
 ### VMT Fallback
 You can use [$fallbackmaterial](https://developer.valvesoftware.com/wiki/$fallbackmaterial) to get VertexLitGeneric on DX9 and PBR shader on DX11.
+First case of usage:
 ```cpp
 VertexLitGeneric
 {
@@ -12,10 +13,23 @@ VertexLitGeneric
 
 	">=DX110"
 	{
-		$fallbackmaterial "models/my_pbr_mat"
+		$fallbackmaterial "models/my_pbr_mat" // or your LUX_Custom material
 	}
 }
 ```
+Second Case of usage:
+```cpp
+VertexLitGeneric
+{
+	$basetexture "models/my_phong_tex"
+
+	">=DX110"
+	{
+		$tessellation "1"
+	}
+}
+```
+
 
 ### CSM
 shaderapidx11 support [Env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) as CS:GO/INS2 style. And require the alpha of lightmaps.
