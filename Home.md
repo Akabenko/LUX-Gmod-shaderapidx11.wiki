@@ -16,6 +16,16 @@ VertexLitGeneric
 }
 ```
 
+### CSM
+shaderapidx11 support CSM as CS:GO/INS2 style. And require the alpha of lightmaps.
+List of the games with Alpha lightmap support:
+- [Counter-Strike:Global Offensive](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive)
+- [Insurgency](https://developer.valvesoftware.com/wiki/Insurgency)
+- [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy)
+- [Black Mesa](https://developer.valvesoftware.com/wiki/Black_Mesa_(Source))
+- [Military Conflict: Vietnam](https://developer.valvesoftware.com/wiki/Military_Conflict:_Vietnam)
+- [Tactical Intervention](https://developer.valvesoftware.com/wiki/Tactical_Intervention) (Download [Tactical Intervention Revived](https://github.com/vingard/Tactical-Intervention-Revived?tab=readme-ov-file#how-to-install))
+
 ### Image formats
 
 | Image format | Value | Description |
