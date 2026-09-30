@@ -87,7 +87,7 @@ VertexLitGeneric
 ### Shaders
 
 | Shader | Description |
-|---||---|
+|---|---|
 | [PBR (Strata shader)](https://developer.valvesoftware.com/wiki/PBR_(Strata_shader)) | More info on [Strata Source wiki](https://wiki.stratasource.org/material/reference/PBR). |
 | [SurfaceGGX](https://developer.valvesoftware.com/wiki/SurfaceGGX) | Ported from [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy) . Can be used without the manual fallback. Gmod already have the fallback to [VertexLitGeneric](https://developer.valvesoftware.com/wiki/VertexLitGeneric) on DX9. |
 |[WorldGGX](https://developer.valvesoftware.com/wiki/WorldGGX)| Ported from [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy) . Can be used without the manual fallback. Gmod already have the fallback to [WorldVertexTransition](https://developer.valvesoftware.com/wiki/WorldVertexTransition) on DX9. |
