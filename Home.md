@@ -17,7 +17,7 @@ VertexLitGeneric
 ```
 
 ### CSM
-shaderapidx11 support CSM as CS:GO/INS2 style. And require the alpha of lightmaps.
+shaderapidx11 support [Env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) as CS:GO/INS2 style. And require the alpha of lightmaps.
 You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https://ficool2.github.io/HammerPlusPlus-Website/tools.html), using `-lightmapformat rgbeastyle3 -propalpha`. The final command line for VRAD++:
 ```
 -final -both -StaticPropPolys -StaticPropLighting -lightmapformat rgbeastyle3 -propalpha -textureshadows -noskyboxrecurse
