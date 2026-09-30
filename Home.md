@@ -131,7 +131,7 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 | IMAGE_FORMAT_BC4 | 74 | 7.6 vtfedit++ ficool2 format. Same as ATI2N. |
 
 
-Used technologies, articles and papers:
+## Used technologies, articles and papers:
 - https://sears2424.github.io/posts/obm-part4/
 - https://www.humus.name/Articles/PracticalClusteredShading.pdf
 - https://bartwronski.com/2019/09/22/local-linear-models-guided-filter/
