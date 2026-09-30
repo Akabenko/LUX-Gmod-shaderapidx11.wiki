@@ -149,6 +149,7 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 - https://sites.google.com/site/richgel99/?pli=1&authuser=0
 - https://developer.download.nvidia.com/SDK/10.5/opengl/src/cascaded_shadow_maps/doc/cascaded_shadow_maps.pdf
 - https://cdn2.unrealengine.com/Resources/files/Final_GDC2011EpicGamesDemo-1726411193.pdf
-
+- https://momentsingraphics.de/I3D2015.html
+- https://bartwronski.com/2019/09/22/local-linear-models-guided-filter/
 
 
