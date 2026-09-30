@@ -11,7 +11,7 @@ VertexLitGeneric
 
 	">=DX110"
 	{
-		$fallbackmaterial "models/my_pbr_mat"
+		[$fallbackmaterial](https://developer.valvesoftware.com/wiki/$fallbackmaterial) "models/my_pbr_mat"
 	}
 }
 ```
