@@ -1,9 +1,9 @@
 # Globals
 
-### Launch
+## Launch
 Add `-shaderapi shaderapidx11` to command line of Garry's mod, [HLMV](https://developer.valvesoftware.com/wiki/Half-Life_Model_Viewer) or [HLMV++](https://developer.valvesoftware.com/wiki/Half-Life_Model_Viewer%2B%2B). Also in next update [Hammer++](https://ficool2.github.io/HammerPlusPlus-Website/download.html) will be get support of `-shaderapi` command. Sad, but adding of `-shaderapi` for Gmod require the Hex patch of the `launcher.dll` [#3253](https://github.com/Facepunch/garrysmod-requests/issues/3253).
 
-### VMT Fallback
+## VMT Fallback
 You can use [$fallbackmaterial](https://developer.valvesoftware.com/wiki/$fallbackmaterial) to get VertexLitGeneric on DX9 and PBR shader on DX11.
 <br>First case of usage:
 ```cpp
@@ -29,6 +29,16 @@ VertexLitGeneric
 	}
 }
 ```
+## Shaders
+`shaderapidx11` based on [LUX shaders](https://developer.valvesoftware.com/wiki/LUX) and on ported shaders from other games.
+| Shader | Description |
+|---|---|
+| [PBR (Strata shader)](https://developer.valvesoftware.com/wiki/PBR_(Strata_shader)) | More info on [Strata Source wiki](https://wiki.stratasource.org/material/reference/PBR). |
+| [SurfaceGGX](https://developer.valvesoftware.com/wiki/SurfaceGGX) | Ported from [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy) . Can be used without the manual fallback. Gmod already have the fallback to [VertexLitGeneric](https://developer.valvesoftware.com/wiki/VertexLitGeneric) on DX9. |
+|[WorldGGX](https://developer.valvesoftware.com/wiki/WorldGGX)| Ported from [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy) . Can be used without the manual fallback. Gmod already have the fallback to [WorldVertexTransition](https://developer.valvesoftware.com/wiki/WorldVertexTransition) on DX9. |
+|[Charatcter](https://developer.valvesoftware.com/wiki/Character_(shader))||
+|[Lightmapped_4WayBlend](https://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend)|With 4 bumpmap support.|
+|Grass | TODO: Document on Valve wiki. |
 
 
 ### CSM
@@ -49,7 +59,7 @@ List of the games with Alpha lightmap support:
 
 You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the CSM [blending with .RGB of lightmaps from G-String by Biohazard90](https://github.com/Biohazard90/g-string_2013/blob/master/sp/src/materialsystem/stdshaders/lightmappedgeneric_ps2_3_x.h#L524). It’s not perfect and doesn’t work for all maps. It looks bad indoors.
 
-### Image formats
+## Image formats
 
 | Image format | Value | Description |
 |---|:---:|---|
@@ -119,17 +129,6 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 | IMAGE_FORMAT_BC6H_UNSIGNED | 72 | 7.6 vtfedit++ ficool2 format. |
 | IMAGE_FORMAT_BC5 | 73 | 7.6 vtfedit++ ficool2 format. Same as ATI1N. |
 | IMAGE_FORMAT_BC4 | 74 | 7.6 vtfedit++ ficool2 format. Same as ATI2N. |
-
-### Shaders
-`shaderapidx11` based on [LUX shaders](https://developer.valvesoftware.com/wiki/LUX) and on ported shaders from other games.
-| Shader | Description |
-|---|---|
-| [PBR (Strata shader)](https://developer.valvesoftware.com/wiki/PBR_(Strata_shader)) | More info on [Strata Source wiki](https://wiki.stratasource.org/material/reference/PBR). |
-| [SurfaceGGX](https://developer.valvesoftware.com/wiki/SurfaceGGX) | Ported from [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy) . Can be used without the manual fallback. Gmod already have the fallback to [VertexLitGeneric](https://developer.valvesoftware.com/wiki/VertexLitGeneric) on DX9. |
-|[WorldGGX](https://developer.valvesoftware.com/wiki/WorldGGX)| Ported from [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy) . Can be used without the manual fallback. Gmod already have the fallback to [WorldVertexTransition](https://developer.valvesoftware.com/wiki/WorldVertexTransition) on DX9. |
-|[Charatcter](https://developer.valvesoftware.com/wiki/Character_(shader))||
-|[Lightmapped_4WayBlend](https://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend)|With 4 bumpmap support.|
-|Grass | TODO: Document on Valve wiki. |
 
 
 
