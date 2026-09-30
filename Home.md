@@ -4,6 +4,7 @@
 Add `-shaderapi shaderapidx11` to command line of Garry's mod, [HLMV](https://developer.valvesoftware.com/wiki/Half-Life_Model_Viewer) or [HLMV++](https://developer.valvesoftware.com/wiki/Half-Life_Model_Viewer%2B%2B). Also in next update [Hammer++](https://ficool2.github.io/HammerPlusPlus-Website/download.html) will be get support of `-shaderapi` command. Sad, but adding of `-shaderapi` for Gmod require the Hex patch of the `launcher.dll` [#3253](https://github.com/Facepunch/garrysmod-requests/issues/3253).
 
 ### VMT Fallback
+You can use [$fallbackmaterial](https://developer.valvesoftware.com/wiki/$fallbackmaterial) to get VertexLitGeneric on DX9 and PBR shader on DX11.
 ```cpp
 VertexLitGeneric
 {
@@ -11,7 +12,7 @@ VertexLitGeneric
 
 	">=DX110"
 	{
-		[$fallbackmaterial](https://developer.valvesoftware.com/wiki/$fallbackmaterial) "models/my_pbr_mat"
+		$fallbackmaterial "models/my_pbr_mat"
 	}
 }
 ```
