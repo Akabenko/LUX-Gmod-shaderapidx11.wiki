@@ -49,7 +49,7 @@ You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https:
 ```
 [CompilePal](https://github.com/ruarai/CompilePal/releases/tag/v029) might come in handy for convenience.
 
-List of the games with Alpha lightmap support:
+List of the games with Alpha lightmap support. You can mount this games:
 - [Counter-Strike:Global Offensive](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive)
 - [Insurgency](https://developer.valvesoftware.com/wiki/Insurgency)
 - [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy)
