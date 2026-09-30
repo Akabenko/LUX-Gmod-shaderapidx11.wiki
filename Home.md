@@ -5,7 +5,7 @@ Add `-shaderapi shaderapidx11` to command line of Garry's mod, [HLMV](https://de
 
 ### VMT Fallback
 You can use [$fallbackmaterial](https://developer.valvesoftware.com/wiki/$fallbackmaterial) to get VertexLitGeneric on DX9 and PBR shader on DX11.
-First case of usage:
+<br>First case of usage:
 ```cpp
 VertexLitGeneric
 {
