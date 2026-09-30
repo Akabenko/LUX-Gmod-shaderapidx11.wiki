@@ -1,15 +1,14 @@
 # Globals
 
 ### VMT Fallback
-```c
+```cpp
 VertexLitGeneric
 {
-$basetexture "models/my_phong_tex"
+	$basetexture "models/my_phong_tex"
 
-">=DX110"
-{
-$fallbackmaterial "models/my_pbr_mat"
-}
-
+	">=DX110"
+	{
+		$fallbackmaterial "models/my_pbr_mat"
+	}
 }
 ```
