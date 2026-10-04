@@ -39,7 +39,7 @@ VertexLitGeneric
 |[Charatcter](https://developer.valvesoftware.com/wiki/Character_(shader))||
 |[Lightmapped_4WayBlend](https://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend)|With 4 bumpmap support.|
 |Grass | TODO: Document on Valve wiki. |
-
+| [Infected](https://developer.valvesoftware.com/wiki/Infected_(shader)) | Ported from [L4D2](https://developer.valvesoftware.com/wiki/Left_4_Dead_2) |
 
 ### CSM
 shaderapidx11 support [Env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) as CS:GO/INS2 style `cl_csm_enabled 1`. And require the alpha of lightmaps.
