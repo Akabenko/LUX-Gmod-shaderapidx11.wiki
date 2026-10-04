@@ -4,7 +4,7 @@
 
 > [Titanfall 1](https://developer.valvesoftware.com/wiki/Titanfall) ships no separate gloss map. Its materials name the `_spc` file for both reflection tint.
 
-# Examples
+## Examples
 
 ```cpp
 "Uber"
@@ -213,3 +213,104 @@ onto this shader unedited, but **this build does not read them**. Setting one ha
 | [`$envmapsaturation`](https://developer.valvesoftware.com/wiki/$envmapsaturation) | [float](https://developer.valvesoftware.com/wiki/Float) | `1.0` | **Works in stock Source, inert here.** |
 | `$allowdiffusemodulation` | [int](https://developer.valvesoftware.com/wiki/Integer) | `1` | **Works in stock Source, inert here:** per-instance modulation always applies. |
 
+## Configuring the textures
+
+Channels the shader actually samples, and the format to author each map in. The **measured in
+Titanfall** rows count the `.vtf` files of that role in Titanfall 1's own content, as a sanity check on
+what the game itself ships.
+
+### $albedoTexture
+
+| Channel/Info | Data |
+|---|---|
+| RGB | Albedo |
+| Alpha | Opacity. Multiplied by `$opacity`, and it is what [`$alphatest`](https://developer.valvesoftware.com/wiki/$alphatest) cuts against |
+| Format | DXT1 when opaque, DXT5 when the alpha is used |
+| Measured in Titanfall | 103 DXT1, 17 DXT5 |
+
+### $normalTexture
+
+| Channel/Info | Data |
+|---|---|
+| Red | X slope |
+| Green | Y slope |
+| Blue | **Never sampled.** Z is implicitly 1 |
+| Alpha | Unused |
+| Format | ATI2N for a two-channel map, DXT1 or DXT5 for three |
+| Measured in Titanfall | 62 DXT1, 38 ATI2N |
+
+The slope is `n.xy = tex.xy * 2.867661 - 1.439453`, z implicitly 1 before the normalize. A conventional
+Source unit normal map is therefore read about 1.43× steeper here than under
+[VertexLitGeneric](https://developer.valvesoftware.com/wiki/VertexLitGeneric), and its stored z is
+ignored.
+
+> Titanfall and Source disagree on the [VTF](https://developer.valvesoftware.com/wiki/Valve_Texture_Format)
+> image format id for ATI2N. A map taken straight out of the game keeps Titanfall's id, which Source
+> reads as a depth format, and the texture does not load until the id is remapped.
+
+### $glossTexture
+
+| Channel/Info | Data |
+|---|---|
+| Red | Gloss. Roughness is `1 - gloss`, floored at 0.04, scaled first by `$glossScale` and `$glossBias` |
+| Green, Blue, Alpha | Unused |
+| Format | DXT1 |
+
+> Titanfall 1 ships no separate gloss map. Its materials name the `_spc` file for both reflection tint
+> and shininess, and 90 of its 99 `_spc` maps are DXT5 with a non-constant alpha — the shininess lives
+> in that alpha. This shader reads gloss from **red**, so pointing `$glossTexture` at a `_spc` file
+> reads the red of the specular tint instead of the shininess.
+
+### $specTexture
+
+| Channel/Info | Data |
+|---|---|
+| RGB | F0, the specular reflectance at normal incidence. Tinted by `$specTint` |
+| Alpha | Unused by this shader |
+| Format | DXT1, or DXT5 if the alpha carries a shininess map for another shader |
+| Measured in Titanfall | 90 DXT5, 9 DXT1 |
+
+### $emissiveTexture and $emissiveMultiplyTexture
+
+| Channel/Info | Data |
+|---|---|
+| RGB | Emitted radiance, and a per-pixel multiplier on it |
+| Alpha | Unused |
+| Format | DXT1 |
+| Measured in Titanfall | 35 DXT1 across its `_ilm` and `_glw` maps |
+
+`$emissiveTint` defaults to `[0 0 0]`, so a material with an emissive texture and no tint does not glow.
+
+### $aoTexture, $cavityTexture, $opacityMultiplyTexture, $detailMaskTexture, $layerBlendTexture
+
+| Channel/Info | Data |
+|---|---|
+| Red | The value. Occlusion, opacity multiplier, detail mask or layer blend ramp |
+| Green, Blue, Alpha | Unused |
+| Format | DXT1 |
+
+### $detailTexture
+
+| Channel/Info | Data |
+|---|---|
+| RGB | Multiplied into the albedo at 2×, so 128 grey leaves the albedo unchanged |
+| Alpha | Unused |
+| Format | DXT1 |
+
+### $detailNormalTexture
+
+| Channel/Info | Data |
+|---|---|
+| Red, Green | Slope offset added around 0.5 to the base normal before it is decoded |
+| Blue | Added and then discarded with the base normal's blue |
+| Format | ATI2N, DXT1 or DXT5 |
+
+### Second layer, brushes only
+
+| Texture | Channels | Format |
+|---|---|---|
+| `$albedo2Texture` | RGB albedo, alpha opacity | DXT1, or DXT5 with alpha |
+| `$normal2Texture` | Red and green as a slope, blue never sampled | ATI2N or DXT1 |
+| `$gloss2Texture` | Red | DXT1 |
+| `$spec2Texture` | RGB F0 | DXT1 |
+| `$layerBlendTexture` | Red, the blend ramp | DXT1 |
