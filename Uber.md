@@ -226,7 +226,7 @@ what the game itself ships.
 | RGB | Albedo |
 | Alpha | Opacity. Multiplied by `$opacity`, and it is what [`$alphatest`](https://developer.valvesoftware.com/wiki/$alphatest) cuts against |
 | Format | DXT1 when opaque, DXT5 when the alpha is used |
-| Measured in Titanfall | 103 DXT1, 17 DXT5 |
+| Measured in Titanfall | DXT1, DXT5 |
 
 ### $normalTexture
 
@@ -237,7 +237,7 @@ what the game itself ships.
 | Blue | **Never sampled.** Z is implicitly 1 |
 | Alpha | Unused |
 | Format | ATI2N for a two-channel map, DXT1 or DXT5 for three |
-| Measured in Titanfall | 62 DXT1, 38 ATI2N |
+| Measured in Titanfall | DXT1, ATI2N |
 
 The slope is `n.xy = tex.xy * 2.867661 - 1.439453`, z implicitly 1 before the normalize. A conventional
 Source unit normal map is therefore read about 1.43× steeper here than under
@@ -268,7 +268,7 @@ ignored.
 | RGB | F0, the specular reflectance at normal incidence. Tinted by `$specTint` |
 | Alpha | Unused by this shader |
 | Format | DXT1, or DXT5 if the alpha carries a shininess map for another shader |
-| Measured in Titanfall | 90 DXT5, 9 DXT1 |
+| Measured in Titanfall | DXT5, DXT1 |
 
 ### $emissiveTexture and $emissiveMultiplyTexture
 
@@ -277,7 +277,7 @@ ignored.
 | RGB | Emitted radiance, and a per-pixel multiplier on it |
 | Alpha | Unused |
 | Format | DXT1 |
-| Measured in Titanfall | 35 DXT1 across its `_ilm` and `_glw` maps |
+| Measured in Titanfall | DXT1 across its `_ilm` and `_glw` maps |
 
 `$emissiveTint` defaults to `[0 0 0]`, so a material with an emissive texture and no tint does not glow.
 
