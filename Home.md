@@ -48,6 +48,12 @@ You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https:
 ```
 -final -both -StaticPropPolys -StaticPropLighting -lightmapformat rgbeastyle3 -propalpha -textureshadows -noskyboxrecurse
 ```
+| -lightmapformat | Description |
+|---|---|
+| rgbea | plus alpha |
+| rgbea3 | plus alpha per bump |
+| rgbeastyle3 | plus alpha per bump per style |
+
 [CompilePal](https://github.com/ruarai/CompilePal/releases/tag/v029) might come in handy for convenience.
 
 List of the games with Alpha lightmap support. You can mount this games:
