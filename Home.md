@@ -17,7 +17,7 @@ VertexLitGeneric
 	}
 }
 ```
-Second Case of usage:
+Second case of usage:
 ```cpp
 VertexLitGeneric
 {
