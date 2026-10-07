@@ -161,3 +161,4 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 - https://graphicsrunner.blogspot.com/2008/07/dual-paraboloid-shadow-maps.html
 - https://media.gdcvault.com/gdc2017/Presentations/Hammon_Earl_PBR_Diffuse_Lighting.pdf
 - https://research.activision.com/publications/2020-03/dynamic-temporal-antialiasing-and-upsampling-in-call-of-duty
+- https://github.com/Facepunch/sbox-public
