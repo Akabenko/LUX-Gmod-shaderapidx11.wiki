@@ -63,6 +63,7 @@ List of the games with Alpha lightmap support. You can mount this games:
 - [Black Mesa](https://developer.valvesoftware.com/wiki/Black_Mesa_(Source))
 - [Military Conflict: Vietnam](https://developer.valvesoftware.com/wiki/Military_Conflict:_Vietnam)
 - [Tactical Intervention](https://developer.valvesoftware.com/wiki/Tactical_Intervention) (Download [Tactical Intervention Revived](https://github.com/vingard/Tactical-Intervention-Revived?tab=readme-ov-file#how-to-install))
+- ~~[Counter-Strike Online 2](https://github.com/lateleite/cso2-launcher)~~ (100 bsp format is not supported)
 
 You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the CSM [blending with .RGB of lightmaps from G-String by Biohazard90](https://github.com/Biohazard90/g-string_2013/blob/master/sp/src/materialsystem/stdshaders/lightmappedgeneric_ps2_3_x.h#L524). It’s not perfect and doesn’t work for all maps. It looks bad indoors.
 
