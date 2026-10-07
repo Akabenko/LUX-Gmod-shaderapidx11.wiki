@@ -12,7 +12,7 @@
 	"$albedoTexture" "models/robots/agp/agp_hemlok_col"
 	"$normalTexture" "models/robots/agp/agp_hemlok_nml"
 	"$specTexture" "models/robots/agp/agp_hemlok_spc"
-	"$glossTexture" "models/robots/agp/agp_hemlok_spc"
+	"$glossTexture" "models/robots/agp/agp_hemlok_gloss"
 	"$glossScale" 1.0
 	"$model" 1
 	"$envmap" "env_cubemap"
