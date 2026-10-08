@@ -38,7 +38,7 @@ VertexLitGeneric
 |[WorldGGX](https://developer.valvesoftware.com/wiki/WorldGGX)| Ported from [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy) . Can be used without the manual fallback. Gmod already have the fallback to [WorldVertexTransition](https://developer.valvesoftware.com/wiki/WorldVertexTransition) on DX9. |
 |[Charatcter](https://developer.valvesoftware.com/wiki/Character_(shader))||
 |[Lightmapped_4WayBlend](https://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend)|With 4 bumpmap support.|
-|Grass | TODO: Document on Valve wiki. |
+| [Grass](https://developer.valvesoftware.com/wiki/Grass_(shader)) |  |
 | [Infected](https://developer.valvesoftware.com/wiki/Infected_(shader)) | Ported from [L4D2](https://developer.valvesoftware.com/wiki/Left_4_Dead_2) |
 | [Uber](https://github.com/Akabenko/LUX-Shaders-Custom-DX11-Gmod/wiki/Uber) | Shader from [Titanfall 2](https://developer.valvesoftware.com/wiki/Titanfall_2). Implemented as universal shader both for brushes and models, so use `$model 1` for model usage. As for Strata PBR. The shader Based on [PBR Diffuse Lighting for GGX+Smith Microsurfaces Earl Hammon, Jr. Lead Software Engineer Respawn Entertainment, LLC](https://media.gdcvault.com/gdc2017/Presentations/Hammon_Earl_PBR_Diffuse_Lighting.pdf). |
 
