@@ -92,7 +92,7 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 | IMAGE_FORMAT_R32F | 27 |  |
 | IMAGE_FORMAT_RGB323232F | 28 | `DXGI_FORMAT_R32G32B32A32_FLOAT` |
 | IMAGE_FORMAT_RGBA32323232F | 29 |  |
-| IMAGE_FORMAT_RG1616F | 30 | Useful for vertex textures. `IMAGE_FORMAT_RG1616F` and `IMAGE_FORMAT_RG3232F` would be a great format for Variance Shadow Maps (VSM shadow filtering), as well as for Dual paraboloid point lights. Not avable for `POSIX`. <br>VSM layers:<br>`.R` - Depth<br>`.G` - Depth^2 |
+| IMAGE_FORMAT_RG1616F | 30 | Useful for vertex textures. Used for Velocity buffer. `IMAGE_FORMAT_RG1616F` and `IMAGE_FORMAT_RG3232F` would be a great format for Variance Shadow Maps (VSM shadow filtering), as well as for Dual paraboloid point lights. Not avable for `POSIX`. <br>VSM layers:<br>`.R` - Depth<br>`.G` - Depth^2 |
 | IMAGE_FORMAT_RG3232F | 31 |  |
 | IMAGE_FORMAT_RGBX8888 | 32 | |
 | IMAGE_FORMAT_NV_NULL | 33 | Same as `IMAGE_FORMAT_R1`. |
@@ -101,30 +101,30 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 | IMAGE_FORMAT_RGBA1010102 | 36 | 10 bit-per component render targets. |
 | IMAGE_FORMAT_BGRA1010102 | 37 | |
 | IMAGE_FORMAT_R16F | 38 | |
-| IMAGE_FORMAT_D16 | 39 | |
-| IMAGE_FORMAT_D15S1 | 40 | Invalid. |
+| IMAGE_FORMAT_D16 | 39 | Default format for shadowmapping. |
+| IMAGE_FORMAT_D15S1 | 40 | Legacy D3D9 format. Invalid. |
 | IMAGE_FORMAT_D32F | 41 | Replaced invalid `IMAGE_FORMAT_D32`. |
-| IMAGE_FORMAT_D24S8 | 42 | |
+| IMAGE_FORMAT_D24S8 | 42 | Default format for Hardware depth. |
 | IMAGE_FORMAT_R24G8 | 43 | Removed `IMAGE_FORMAT_LINEAR_D24S8 `. |
 | IMAGE_FORMAT_D24X8 | 44 |  |
 | IMAGE_FORMAT_D32FS8X24 | 45 | Removed `IMAGE_FORMAT_D24X4S4`. |
 | IMAGE_FORMAT_D24FS8 | 46 |  Invalid. |
-| IMAGE_FORMAT_D16_SHADOW | 47 |  |
-| IMAGE_FORMAT_D24X8_SHADOW | 48 |  |
+| IMAGE_FORMAT_D16_SHADOW | 47 | Same as D16. |
+| IMAGE_FORMAT_D24X8_SHADOW | 48 | Same as D24X8. |
 | IMAGE_FORMAT_RGB111110F | 49 | HDR 32 bit format. Removed `IMAGE_FORMAT_LINEAR_BGRX888`.  |
 | IMAGE_FORMAT_R1 | 50 | With fallback to `IMAGE_FORMAT_R8`. Removed `IMAGE_FORMAT_LINEAR_RGBA8888`. |
 | IMAGE_FORMAT_RG88 | 51 | Removed `IMAGE_FORMAT_LINEAR_ABGR8888`.  |
 | IMAGE_FORMAT_R9G9B9E5_SHAREDEXP | 52 | Removed `IMAGE_FORMAT_LINEAR_ARGB8888`.  |
 | IMAGE_FORMAT_R16 | 53 | Removed `IMAGE_FORMAT_LINEAR_BGRA8888`. |
 | IMAGE_FORMAT_R32 | 54 | Used for compute shader tonemapping from Titanfall. Removed `IMAGE_FORMAT_LINEAR_RGB888`.  |
-| IMAGE_FORMAT_LINEAR_BGR888 | 55 | Invalid. |
-| IMAGE_FORMAT_LINEAR_BGRX5551 | 56 | Invalid. |
-| IMAGE_FORMAT_LINEAR_I8 | 57 | Invalid. |
-| IMAGE_FORMAT_LINEAR_RGBA16161616 | 58 | Invalid. |
-| IMAGE_FORMAT_LINEAR_A8 | 59 | Invalid. |
-| IMAGE_FORMAT_LINEAR_DXT1 | 60 | Invalid. |
-| IMAGE_FORMAT_LINEAR_DXT3 | 61 | Invalid. |
-| IMAGE_FORMAT_LINEAR_DXT5 | 62 | Invalid. |
+| IMAGE_FORMAT_LINEAR_BGR888 | 55 | Invalid Xbox360 format. |
+| IMAGE_FORMAT_LINEAR_BGRX5551 | 56 | Invalid Xbox360 format. |
+| IMAGE_FORMAT_LINEAR_I8 | 57 | Invalid Xbox360 format. |
+| IMAGE_FORMAT_LINEAR_RGBA16161616 | 58 | Invalid Xbox360 format. |
+| IMAGE_FORMAT_LINEAR_A8 | 59 | Invalid Xbox360 format. |
+| IMAGE_FORMAT_LINEAR_DXT1 | 60 | Invalid Xbox360 format. |
+| IMAGE_FORMAT_LINEAR_DXT3 | 61 | Invalid Xbox360 format. |
+| IMAGE_FORMAT_LINEAR_DXT5 | 62 | Invalid Xbox360 format. |
 | IMAGE_FORMAT_LE_BGRX8888 | 63 | Invalid. |
 | IMAGE_FORMAT_LE_BGRA8888 | 64 | Invalid. |
 | IMAGE_FORMAT_DXT1_RUNTIME | 65 | Invalid. |
