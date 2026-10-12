@@ -71,7 +71,7 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 
 | Image format | Value | Description |
 |---|:---:|---|
-| IMAGE_FORMAT_I8 | 5 | Same as `IMAGE_FORMAT_R8`. |
+| IMAGE_FORMAT_I8 | 5 | Used as `IMAGE_FORMAT_R8`. |
 | IMAGE_FORMAT_IA88 | 6 | Fallback to `IMAGE_FORMAT_RGBA8888`. |
 | IMAGE_FORMAT_P8 | 7 | Invalid. |
 | IMAGE_FORMAT_A8 | 8 | `DXGI_FORMAT_A8_UNORM`. |
@@ -95,7 +95,7 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 | IMAGE_FORMAT_RG1616F | 30 | Useful for vertex textures. Used for Velocity buffer. `IMAGE_FORMAT_RG1616F` and `IMAGE_FORMAT_RG3232F` would be a great format for Variance Shadow Maps (VSM shadow filtering), as well as for Dual paraboloid point lights. Not avable for `POSIX`. <br>VSM layers:<br>`.R` - Depth<br>`.G` - Depth^2 |
 | IMAGE_FORMAT_RG3232F | 31 |  |
 | IMAGE_FORMAT_RGBX8888 | 32 | |
-| IMAGE_FORMAT_NV_NULL | 33 | Same as `IMAGE_FORMAT_R1`. |
+| IMAGE_FORMAT_NV_NULL | 33 | Used as `IMAGE_FORMAT_R1`. |
 | IMAGE_FORMAT_ATI1N | 34 | BC4. Two-surface ATI1N **.vtf** format. |
 | IMAGE_FORMAT_ATI2N | 35 | BC5. One-surface ATI2N / DXN format. **.vtf** texture format for bump texture. Third layer should be calculated from `.xy`, but `.z` layer is always white. So you can use it in custom shaders and calculate `.z` manual, using `HLSL`. This format used 3Dc block-based compression technique: [ATI Radeon X800 3Dc™ White Paper](https://web.archive.org/web/20051030091037/http://www.ati.com/products/radeonx800/3DcWhitePaper.pdf). |
 | IMAGE_FORMAT_RGBA1010102 | 36 | 10 bit-per component render targets. |
