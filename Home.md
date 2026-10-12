@@ -90,7 +90,7 @@ You can force CSM `cl_csm_enabled 2` even without alpha of lightmap, using the C
 | IMAGE_FORMAT_UVWQ8888 | 23 |  |
 | IMAGE_FORMAT_UVLX8888 | 26 |  |
 | IMAGE_FORMAT_R32F | 27 |  |
-| IMAGE_FORMAT_RGB323232F | 28 | `DXGI_FORMAT_R32G32B32A32_FLOAT` |
+| IMAGE_FORMAT_RGB323232F | 28 | `DXGI_FORMAT_R32G32B32_FLOAT` |
 | IMAGE_FORMAT_RGBA32323232F | 29 |  |
 | IMAGE_FORMAT_RG1616F | 30 | Useful for vertex textures. Used for Velocity buffer. `IMAGE_FORMAT_RG1616F` and `IMAGE_FORMAT_RG3232F` would be a great format for Variance Shadow Maps (VSM shadow filtering), as well as for Dual paraboloid point lights. Not avable for `POSIX`. <br>VSM layers:<br>`.R` - Depth<br>`.G` - Depth^2 |
 | IMAGE_FORMAT_RG3232F | 31 |  |
